@@ -1,0 +1,58 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+
+table {
+    border-collapse: collapse;
+    width: 95%;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+th, td { padding: 12px; text-align: left; border: 1px solid #ddd; }
+th { background-color: #3498db; color: white; }
+
+/* Wide Name Column */
+.wide-col, td:nth-child(3) { width: 350px; }
+
+/* Identical Action Buttons */
+.action-container { display: flex; gap: 8px; align-items: center; }
+.action-btn {
+    display: inline-block;
+    width: 85px;
+    padding: 8px 0;
+    text-align: center;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+.edit-style { background-color: #f1c40f; color: black; }
+.delete-style { background-color: #e74c3c; color: white; }
+
+/* Centered Form Cards */
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 400px;
+}
+label { display: block; margin-top: 10px; font-weight: bold; }
+input[type="text"], input[type="email"] {
+    width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;
+}
+.submit-btn {
+    width: 100%; background-color: #2ecc71; color: white; padding: 12px; border: none; border-radius: 4px; margin-top: 20px; cursor: pointer;
+}
+.search-container { width: 95%; margin-bottom: 15px; }
+.footer-links { margin-top: 20px; }
